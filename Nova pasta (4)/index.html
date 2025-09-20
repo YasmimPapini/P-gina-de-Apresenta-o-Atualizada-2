@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+     <header>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="mostrarSecao('vida')">Minha vida</a></li>
+                <li><a href="#" onclick="mostrarSecao('hobbies')">Meus hobbies</a></li>
+                <li><a href="#" onclick="mostrarSecao('pets')">Meus pets</a></li>
+                <li><a href="#" onclick="mostrarSecao('carreira')">Carreira</a></li>
+            </ul>
+        </nav>
+     </header>
+    
+<main>
+
+</main>
+    <section id="vida" class="secao">
+        <h2>Minha vida :)</h2>
+        <p>tenho 21 anos atualmente faço faculdade na fatec</p>
+    </section>
+
+    <section id="hobbies" class="secao">
+        <h2>Meus hobbies!!</h2>
+        <p>Adoro ler e conhecer novas histórias.</p>
+        <h3>Lista de livros favoristos</h3>
+        <ol>
+            <li>A hiptose do amor</li>
+            <li>Harry Potter</li>
+            <li>Percy Jackson</li>
+        </ol>
+    </section>
+
+    <section id="pets" class="secao">
+        <h2>Meus pets</h2>
+        <p>Sempre tive gatos, atualmente tenho 3 (2 fêmeas e 1 macho)</p>
+    </section>
+
+    <section id="carreira" class="secao">
+        <h2>Carreira</h2>
+        <p>Formada em Gestão Comercial pela FATEC de Guaratinguetá, cursando atualmente Gestão da Tecnologia da Informação</p>
+    </section>
+
+<footer>
+    <p>Feito com 💖 por Yasmim ✨🐱</p>
+    
+    <div class="links">
+        <a href="https://www.instagram.com/yasmimpapini?igsh=MWkwYzltOW9kc3BrdQ%3D%3D&utm_source=qr" target="_blank"  class="botao">
+            <img src="instagram.png" alt="Instagram" class="icone">
+        </a> 
+        
+        <a href="https://www.linkedin.com/in/yasmim-papini-moulin-ferreira-56b42b236?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="botao">
+            <img src="linkedin.png" alt="linkedin" class="icone">
+        </a>
+        
+        <a href="https://github.com/YasmimPapini" target="_blank" class="botao">
+             <img src="github.png" alt="GitHub" class="icone">
+        </a>
+       
+    </div>
+
+</footer>
+<script>
+    window.onload=function(){
+        document.querySelectorAll("section"). forEach(secao => {
+            secao.style.display="block";
+        });
+    }
+    function mostrarSecao(id){
+        document.querySelectorAll("section").forEach(secao=> {
+            secao.style.display="none"
+        });
+    document.getElementById(id).style.display="block";
+    }
+  
+</script>
+</body>
+</html>

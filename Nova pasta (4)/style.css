@@ -1,0 +1,115 @@
+:root {
+    --rosa-chiclete:#FF4FCB;
+    --rosa-bebe: #FFB6E6;
+    --rosa-neon: #FF00CC;
+    --branco-algodao: #FFFFFF;
+    --cinza-doce: #F3F3F3;
+    --preto-suave:  #222222;
+    --dourado-glam:#FFD700;
+
+
+}
+
+header{
+    background-color: var(--rosa-bebe);
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-family: "Lobster";
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+nav ul li a {
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--cinza-doce);
+    padding: 8px 15px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav ul li a:hover{
+    background-color: var(--rosa-chiclete);
+    color: var(--branco-algodao);
+    text-shadow: 0 0 5px var(--rosa-neon), 0 0 10px var(--rosa-neon);
+    box-shadow: 0 0 8px var(--rosa-chiclete);
+}
+
+nav ul li a:active{
+    color: var(--dourado-glam);
+}
+
+.secao{
+    display: none;
+    padding: 40px;
+    margin: 20px auto;
+    max-width: 800px;
+    background: rga(255, 255, 255. 0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgb(0, 0, 0, 0.2);
+    color: var(--cinza-doce);
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+body{
+    background: url(baixados\ \(7\).jpeg);
+}
+
+h2{
+    font-family: "Lobster";
+    font-weight: 400;
+    font-style: normal;
+}
+
+h3{
+    font-family: "Lobster";
+    font-weight: 400;
+    font-style: normal;
+}
+ol{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    list-style: none;
+}
+
+p{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: var(--cinza-doce);
+    font-weight: bold;
+}
+
+footer{
+    text-align: center;
+    
+}
+
+.links{
+    text-align: center;
+    margin-top: 10px;
+}
+.links a {
+    margin: 0 10px;
+    display: inline-block;
+}
+.links img.icone{
+    width: 50px;
+    transition: transform 0.3s ease-in-out;
+}
+.links img.icones:hover{
+    transform: scale(1.2);
+}
